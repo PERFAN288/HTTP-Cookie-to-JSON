@@ -13,15 +13,8 @@
 - 📋 **Автодополнение** обязательных полей (ds_user_id, csrftoken)
 - 🎯 **Поддержка Instagram** кук и специфичных форматов
 
-## 🛠️ Установка
 
-```bash
-git clone https://github.com/mamontov-lzt/cookie-converter.git
-cd cookie-converter
-dotnet build
-dotnet run 
-
-📝 Использование
+## 📝 Использование
 Запустите программу
 
 Введите HTTP Cookie строку
@@ -39,7 +32,6 @@ dotnet run
 
 ## English version 🇺🇸
 
-```markdown
 # 🍪 HTTP Cookie to JSON Converter
 
 ![C#](https://img.shields.io/badge/C%23-8.0%2B-blue?style=flat-square&logo=c-sharp)
@@ -55,14 +47,6 @@ dotnet run
 - 📋 **Auto-completion** of required fields (ds_user_id, csrftoken)
 - 🎯 **Instagram support** for specific cookie formats
 
-## 🛠️ Installation
-
-```bash
-git clone https://github.com/mamontov-lzt/cookie-converter.git
-cd cookie-converter
-dotnet build
-dotnet run
-
 📝 Usage
 Run the program
 
@@ -76,10 +60,6 @@ Use for automation and testing
 #csharp #dotnet #cookie #json #converter #instagram #automation #development
 
 
-
-## Дополнительные стикеры для README:
-
-```markdown
 ## 📊 Статистика
 
 ![Lines of code](https://img.shields.io/badge/Lines-250%2B-brightgreen?style=flat-square)
